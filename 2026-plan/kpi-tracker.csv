@@ -1,0 +1,16 @@
+Month,Revenue (BHD),Profit (BHD),# Therapists,Marketing spent (BHD),Cash in bank (BHD),Sales per therapist (=Revenue/therapists),Profit per therapist (=Profit/therapists),Marketing % of sales (=Marketing/Revenue),Notes
+TARGET / GREEN,"9,000-12,000",">0, growing","3 (no 4th until gate passed)",5-10% of revenue,"10,000+ (1-2 months costs)","3,500-4,000+","1,000+",5%-10%,"Green on all four = ready to grow"
+AMBER,"6,800-9,000",small positive,3,3%-4.9% of revenue,"6,500-10,000 (~1 month)","2,300-3,499",0-999,3%-4.9%,"Watch closely"
+RED (fix before adding cost),"below 6,800 (below break-even)",negative,,"below 3% or zero","below 6,500","below 2,300","below 0","below 3%","Stop and fix this number"
+Jan,,,3,,,,,,
+Feb,,,3,,,,,,
+Mar,,,3,,,,,,
+Apr,,,3,,,,,,
+May,,,3,,,,,,
+Jun,,,3,,,,,,
+Jul,,,3,,,,,,
+Aug,,,3,,,,,,
+Sep,,,3,,,,,,
+Oct,,,3,,,,,,
+Nov,,,3,,,,,,
+Dec,,,3,,,,,,
