@@ -13,6 +13,7 @@ anyone, market every single month, and rebuild the cash in the bank.
 | File | What it's for |
 |---|---|
 | [`2026-business-plan.md`](2026-business-plan.md) | The main plan — the relaunch ramp quarter by quarter, the 8 rules turned into 2026 actions, and the 4 numbers to watch. |
+| [`reopening-month-plan.md`](reopening-month-plan.md) | The first 30 days, week by week — readiness checklist, soft launch, grand reopening, and stabilising. Start here on day one. |
 | [`kpi-tracker.csv`](kpi-tracker.csv) | Open it each month, type in 4 numbers, and instantly see if you're on target (green) or off (red). |
 | [`hiring-gate-checklist.md`](hiring-gate-checklist.md) | The strict "can I add a 4th therapist yet?" test. Read it **before** hiring anyone. |
 | [`marketing-calendar.md`](marketing-calendar.md) | How much to spend on marketing each month (5–10% of sales) and on what — never a zero month again. |

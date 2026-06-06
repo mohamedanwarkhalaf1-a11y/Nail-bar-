@@ -47,6 +47,8 @@ Don't expect month 1 to look like a full salon. Ramp deliberately.
 - **Target:** reach ~6,800–7,000 BHD/month (break-even). Each therapist to
   ~2,300+/month.
 - Reactivate old clients (messages, a reopening offer), build the booking habit.
+- **For the first 30 days, follow the week-by-week** `reopening-month-plan.md`
+  (readiness checklist → soft launch → grand reopening → stabilise).
 
 ### Q2 · Apr–Jun — Build the cushion
 - **Target:** each therapist ~2,800–3,200/month → salon ~8,500–9,500/month.
